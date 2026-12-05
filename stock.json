@@ -1,27 +1,7 @@
 {
-  "lastUpdated": "2026-12-05T18:05:33.184Z",
+  "lastUpdated": "2026-12-05T20:05:29.736Z",
   "source": "https://fruityblox.com/stock",
   "normal": [
-    {
-      "name": "Rocket",
-      "rarity": "Natural",
-      "beli": 5000,
-      "robux": 50
-    },
-    {
-      "name": "Spin",
-      "rarity": "Natural",
-      "beli": 7500,
-      "robux": 75
-    },
-    {
-      "name": "Bomb",
-      "rarity": "Natural",
-      "beli": 80000,
-      "robux": 220
-    }
-  ],
-  "mirage": [
     {
       "name": "Rocket",
       "rarity": "Natural",
@@ -47,28 +27,60 @@
       "robux": 180
     },
     {
-      "name": "Diamond",
-      "rarity": "Natural",
-      "beli": 600000,
-      "robux": 1000
+      "name": "Flame",
+      "rarity": "Elemental",
+      "beli": 250000,
+      "robux": 550
     },
     {
-      "name": "Creation",
+      "name": "Eagle",
+      "rarity": "Beast",
+      "beli": 550000,
+      "robux": 975
+    }
+  ],
+  "mirage": [
+    {
+      "name": "Rocket",
       "rarity": "Natural",
-      "beli": 1400000,
-      "robux": 1750
+      "beli": 5000,
+      "robux": 50
     },
     {
-      "name": "Sound",
+      "name": "Spin",
       "rarity": "Natural",
-      "beli": 1700000,
-      "robux": 1900
+      "beli": 7500,
+      "robux": 75
     },
     {
-      "name": "Spirit",
+      "name": "Blade",
       "rarity": "Natural",
-      "beli": 3400000,
-      "robux": 2550
+      "beli": 30000,
+      "robux": 100
+    },
+    {
+      "name": "Eagle",
+      "rarity": "Beast",
+      "beli": 550000,
+      "robux": 975
+    },
+    {
+      "name": "Light",
+      "rarity": "Elemental",
+      "beli": 650000,
+      "robux": 1100
+    },
+    {
+      "name": "Rubber",
+      "rarity": "Natural",
+      "beli": 750000,
+      "robux": 1200
+    },
+    {
+      "name": "Blizzard",
+      "rarity": "Elemental",
+      "beli": 2400000,
+      "robux": 2250
     }
   ]
 }
