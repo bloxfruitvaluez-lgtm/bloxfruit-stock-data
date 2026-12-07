@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:05:37.183Z",
+  "lastUpdated": "2026-12-07T22:05:30.384Z",
   "source": "https://fruityblox.com/stock",
   "normal": [
     {
@@ -35,10 +35,10 @@
       "robux": 75
     },
     {
-      "name": "Bomb",
+      "name": "Spring",
       "rarity": "Natural",
-      "beli": 80000,
-      "robux": 220
+      "beli": 60000,
+      "robux": 180
     },
     {
       "name": "Spike",
@@ -47,16 +47,22 @@
       "robux": 380
     },
     {
-      "name": "Light",
+      "name": "Sand",
       "rarity": "Elemental",
-      "beli": 650000,
-      "robux": 1100
+      "beli": 420000,
+      "robux": 850
     },
     {
-      "name": "Magma",
+      "name": "Dark",
       "rarity": "Elemental",
-      "beli": 960000,
-      "robux": 1300
+      "beli": 500000,
+      "robux": 950
+    },
+    {
+      "name": "Phoenix",
+      "rarity": "Beast",
+      "beli": 1800000,
+      "robux": 2000
     }
   ]
 }
