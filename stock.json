@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T16:05:31.211Z",
+  "lastUpdated": "2026-12-22T18:05:30.787Z",
   "source": "https://fruityblox.com/stock",
   "normal": [
     {
@@ -41,10 +41,10 @@
       "robux": 75
     },
     {
-      "name": "Blade",
+      "name": "Spring",
       "rarity": "Natural",
-      "beli": 30000,
-      "robux": 100
+      "beli": 60000,
+      "robux": 180
     },
     {
       "name": "Smoke",
@@ -65,10 +65,10 @@
       "robux": 850
     },
     {
-      "name": "Rubber",
+      "name": "Ghost",
       "rarity": "Natural",
-      "beli": 750000,
-      "robux": 1200
+      "beli": 940000,
+      "robux": 1275
     }
   ]
 }
