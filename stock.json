@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T06:32:48.039Z",
+  "lastUpdated": "2026-12-22T08:05:43.012Z",
   "source": "https://fruityblox.com/stock",
   "normal": [
     {
@@ -27,22 +27,16 @@
       "robux": 220
     },
     {
-      "name": "Flame",
+      "name": "Smoke",
       "rarity": "Elemental",
-      "beli": 250000,
-      "robux": 550
+      "beli": 100000,
+      "robux": 250
     },
     {
       "name": "Eagle",
       "rarity": "Beast",
       "beli": 550000,
       "robux": 975
-    },
-    {
-      "name": "Creation",
-      "rarity": "Natural",
-      "beli": 1400000,
-      "robux": 1750
     }
   ],
   "mirage": [
@@ -65,28 +59,28 @@
       "robux": 100
     },
     {
-      "name": "Dark",
+      "name": "Bomb",
+      "rarity": "Natural",
+      "beli": 80000,
+      "robux": 220
+    },
+    {
+      "name": "Smoke",
       "rarity": "Elemental",
-      "beli": 500000,
-      "robux": 950
+      "beli": 100000,
+      "robux": 250
     },
     {
-      "name": "Rubber",
+      "name": "Flame",
+      "rarity": "Elemental",
+      "beli": 250000,
+      "robux": 550
+    },
+    {
+      "name": "Ghost",
       "rarity": "Natural",
-      "beli": 750000,
-      "robux": 1200
-    },
-    {
-      "name": "Buddha",
-      "rarity": "Beast",
-      "beli": 1200000,
-      "robux": 1650
-    },
-    {
-      "name": "Love",
-      "rarity": "Natural",
-      "beli": 1300000,
-      "robux": 1700
+      "beli": 940000,
+      "robux": 1275
     }
   ]
 }
