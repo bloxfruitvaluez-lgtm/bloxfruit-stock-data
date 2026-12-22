@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T18:05:30.787Z",
+  "lastUpdated": "2026-12-22T20:05:31.262Z",
   "source": "https://fruityblox.com/stock",
   "normal": [
     {
@@ -15,16 +15,22 @@
       "robux": 75
     },
     {
-      "name": "Diamond",
+      "name": "Rubber",
       "rarity": "Natural",
-      "beli": 600000,
-      "robux": 1000
+      "beli": 750000,
+      "robux": 1200
     },
     {
-      "name": "Mammoth",
-      "rarity": "Beast",
-      "beli": 2700000,
-      "robux": 2350
+      "name": "Creation",
+      "rarity": "Natural",
+      "beli": 1400000,
+      "robux": 1750
+    },
+    {
+      "name": "Shadow",
+      "rarity": "Natural",
+      "beli": 2900000,
+      "robux": 2425
     }
   ],
   "mirage": [
@@ -41,22 +47,22 @@
       "robux": 75
     },
     {
-      "name": "Spring",
+      "name": "Blade",
       "rarity": "Natural",
-      "beli": 60000,
-      "robux": 180
+      "beli": 30000,
+      "robux": 100
     },
     {
-      "name": "Smoke",
-      "rarity": "Elemental",
-      "beli": 100000,
-      "robux": 250
+      "name": "Spike",
+      "rarity": "Natural",
+      "beli": 180000,
+      "robux": 380
     },
     {
-      "name": "Flame",
+      "name": "Ice",
       "rarity": "Elemental",
-      "beli": 250000,
-      "robux": 550
+      "beli": 350000,
+      "robux": 750
     },
     {
       "name": "Sand",
@@ -65,10 +71,10 @@
       "robux": 850
     },
     {
-      "name": "Ghost",
+      "name": "Rubber",
       "rarity": "Natural",
-      "beli": 940000,
-      "robux": 1275
+      "beli": 750000,
+      "robux": 1200
     }
   ]
 }
