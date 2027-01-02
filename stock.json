@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T08:05:26.066Z",
+  "lastUpdated": "2027-01-02T10:05:39.890Z",
   "source": "https://fruityblox.com/stock",
   "normal": [
     {
@@ -27,12 +27,6 @@
       "rarity": "Natural",
       "beli": 5000,
       "robux": 50
-    },
-    {
-      "name": "Spin",
-      "rarity": "Natural",
-      "beli": 7500,
-      "robux": 75
     }
   ]
 }
